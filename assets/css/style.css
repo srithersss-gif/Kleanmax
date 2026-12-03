@@ -733,7 +733,7 @@ ul {
    ========================================================================== */
 
 .trust-bar {
-    background-color: var(--bg-color);
+    background: linear-gradient(135deg, #ecfdf5 0%, #d1fae5 50%, #e6faf1 100%);
     padding: 3rem 0;
     margin-top: 0;
 }
@@ -761,10 +761,10 @@ ul {
     align-items: center;
     justify-content: center;
     background: var(--bg-color);
-    border: 1px solid var(--border-color);
+    border: 1px solid rgba(21, 178, 109, 0.22);
     border-radius: 14px;
     padding: 1.25rem 1rem;
-    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05);
+    box-shadow: 0 6px 20px rgba(21, 178, 109, 0.1);
     transition: transform 0.25s ease, border-color 0.25s ease, background 0.25s ease, box-shadow 0.25s ease;
 }
 
@@ -1418,7 +1418,7 @@ ul {
     }
 
     .hero-overlay {
-        background: linear-gradient(135deg, rgba(10, 15, 35, 0.88) 0%, rgba(10, 26, 46, 0.78) 100%);
+        background: linear-gradient(135deg, rgba(10, 15, 35, 0.68) 0%, rgba(10, 26, 46, 0.48) 100%);
     }
 }
 
@@ -3322,7 +3322,7 @@ select {
     left: 0 !important;
     width: 100% !important;
     height: 100% !important;
-    background: linear-gradient(135deg, rgba(10, 15, 35, 0.88) 0%, rgba(10, 26, 46, 0.78) 100%) !important;
+    background: linear-gradient(135deg, rgba(10, 15, 35, 0.68) 0%, rgba(10, 26, 46, 0.48) 100%) !important;
     z-index: 1 !important;
 }
 
