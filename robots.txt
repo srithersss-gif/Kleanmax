@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://kleanmax.com/sitemap.xml
+Sitemap: https://www.kleanmax.com/sitemap.xml

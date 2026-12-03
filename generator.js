@@ -8,11 +8,11 @@ const template = fs.readFileSync(templatePath, 'utf-8');
 const rootPath = process.cwd();
 
 let sitemapUrls = [];
-sitemapUrls.push('https://kleanmax.com/');
-sitemapUrls.push('https://kleanmax.com/about');
-sitemapUrls.push('https://kleanmax.com/services');
-sitemapUrls.push('https://kleanmax.com/gallery');
-sitemapUrls.push('https://kleanmax.com/locations');
+sitemapUrls.push('https://www.kleanmax.com/');
+sitemapUrls.push('https://www.kleanmax.com/about/');
+sitemapUrls.push('https://www.kleanmax.com/services/');
+sitemapUrls.push('https://www.kleanmax.com/gallery/');
+sitemapUrls.push('https://www.kleanmax.com/locations/');
 
 data.forEach(service => {
     let output = template;
@@ -73,7 +73,7 @@ data.forEach(service => {
     }
 
     fs.writeFileSync(path.join(serviceDir, 'index.html'), output);
-    sitemapUrls.push(`https://kleanmax.com/${service.slug}`);
+    sitemapUrls.push(`https://www.kleanmax.com/${service.slug}/`);
     console.log(`Generated Service Page: ${service.slug}/index.html`);
 });
 

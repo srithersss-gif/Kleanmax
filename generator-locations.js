@@ -48,7 +48,7 @@ locations.forEach((loc, index) => {
     for (let i = 1; i <= 6; i++) {
         const nextLoc = locations[(index + i) % locations.length];
         related.push(
-            `<a href="/${nextLoc.slug}" style="background: rgba(255,255,255,0.1); color: inherit; padding: 6px 12px; border-radius: 20px; font-size: 0.85rem; text-decoration: none; border: 1px solid rgba(0,0,0,0.1); display: inline-block;">${nextLoc.name}</a>`
+            `<a href="/${nextLoc.slug}/" style="background: rgba(255,255,255,0.1); color: inherit; padding: 6px 12px; border-radius: 20px; font-size: 0.85rem; text-decoration: none; border: 1px solid rgba(0,0,0,0.1); display: inline-block;">${nextLoc.name}</a>`
         );
     }
     const relatedLocationsList = related.join('');

@@ -8,17 +8,17 @@ const html = `<!DOCTYPE html>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Commercial &amp; Industrial Cleaning Projects in Chennai | Kleanmax Gallery</title>
     <meta name="description" content="Explore Kleanmax commercial and industrial cleaning projects in Chennai, including office, factory, warehouse, hospital, floor care and professional facility cleaning.">
-    <link rel="canonical" href="https://kleanmax.com/gallery">
+    <link rel="canonical" href="https://www.kleanmax.com/gallery/">
     <meta property="og:title" content="Commercial &amp; Industrial Cleaning Projects | Kleanmax Gallery">
     <meta property="og:description" content="Explore professional commercial cleaning projects by Kleanmax across offices, factories, warehouses and industrial facilities in Chennai.">
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://kleanmax.com/gallery">
-    <meta property="og:image" content="https://kleanmax.com/assets/images/industrial-cleaning-chennai.png">
+    <meta property="og:url" content="https://www.kleanmax.com/gallery/">
+    <meta property="og:image" content="https://www.kleanmax.com/assets/images/industrial-cleaning-chennai.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="/assets/css/style.css">
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Kleanmax","url":"https://kleanmax.com","telephone":"+91 73388 82034","address":{"@type":"PostalAddress","addressLocality":"Chennai","addressCountry":"IN"}}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Kleanmax","url":"https://www.kleanmax.com/","telephone":"+91 73388 82034","address":{"@type":"PostalAddress","addressLocality":"Chennai","addressCountry":"IN"}}</script>
     <style>
 /* =============================================
    GALLERY PAGE STYLES
@@ -159,47 +159,47 @@ const html = `<!DOCTYPE html>
     <nav class="desktop-nav" aria-label="Main Navigation">
       <ul>
         <li><a href="/">Home</a></li>
-        <li><a href="/about">About Us</a></li>
+        <li><a href="/about/">About Us</a></li>
         <li class="nav-item has-dropdown">
-          <a href="/services" class="nav-link dropdown-toggle" aria-haspopup="true" aria-expanded="false">Services <span class="dropdown-icon">&#9660;</span></a>
+          <a href="/services/" class="nav-link dropdown-toggle" aria-haspopup="true" aria-expanded="false">Services <span class="dropdown-icon">&#9660;</span></a>
           <ul class="dropdown-menu level-1">
-            <li class="dropdown-item has-submenu"><div class="submenu-link-wrapper"><a href="/office-cleaning-services">Office Cleaning Services</a><button class="submenu-toggle" aria-expanded="false" aria-label="Toggle submenu">&#8250;</button></div><ul class="dropdown-submenu level-2"><li><a href="/office-cleaning-services">Corporate Office Cleaning</a></li><li><a href="/office-cleaning-services">IT Park Cleaning</a></li><li><a href="/office-cleaning-services">Daily Office Cleaning</a></li><li><a href="/office-cleaning-services">Periodic Office Cleaning</a></li></ul></li>
-            <li class="dropdown-item has-submenu"><div class="submenu-link-wrapper"><a href="/commercial-cleaning-services">Commercial Cleaning Services</a><button class="submenu-toggle" aria-expanded="false" aria-label="Toggle submenu">&#8250;</button></div><ul class="dropdown-submenu level-2"><li><a href="/commercial-cleaning-services">Retail Cleaning</a></li><li><a href="/commercial-cleaning-services">Showroom Cleaning</a></li><li><a href="/commercial-cleaning-services">Mall Cleaning</a></li><li><a href="/commercial-cleaning-services">Commercial Building Cleaning</a></li></ul></li>
-            <li class="dropdown-item has-submenu"><div class="submenu-link-wrapper"><a href="/industrial-cleaning-services">Industrial Cleaning Services</a><button class="submenu-toggle" aria-expanded="false" aria-label="Toggle submenu">&#8250;</button></div><ul class="dropdown-submenu level-2"><li><a href="/factory-cleaning">Factory Cleaning</a></li><li><a href="/industrial-cleaning-services">Industrial Floor Cleaning</a></li><li><a href="/industrial-cleaning-services">Production Area Cleaning</a></li><li><a href="/industrial-cleaning-services">Heavy-Duty Industrial Cleaning</a></li></ul></li>
-            <li class="dropdown-item"><a href="/factory-cleaning">Factory Cleaning</a></li>
-            <li class="dropdown-item has-submenu"><div class="submenu-link-wrapper"><a href="/warehouse-cleaning">Warehouse Cleaning</a><button class="submenu-toggle" aria-expanded="false" aria-label="Toggle submenu">&#8250;</button></div><ul class="dropdown-submenu level-2"><li><a href="/warehouse-cleaning">Warehouse Floor Cleaning</a></li><li><a href="/warehouse-cleaning">Aisle Cleaning</a></li><li><a href="/warehouse-cleaning">High-Level Dusting</a></li><li><a href="/warehouse-cleaning">Industrial Warehouse Cleaning</a></li></ul></li>
-            <li class="dropdown-item"><a href="/deep-cleaning-services">Deep Cleaning Services</a></li>
-            <li class="dropdown-item has-submenu"><div class="submenu-link-wrapper"><a href="/floor-cleaning">Floor Care &amp; Polishing</a><button class="submenu-toggle" aria-expanded="false" aria-label="Toggle submenu">&#8250;</button></div><ul class="dropdown-submenu level-2"><li><a href="/floor-cleaning">Floor Scrubbing</a></li><li><a href="/floor-cleaning">Floor Polishing</a></li><li><a href="/floor-cleaning">Marble Polishing</a></li><li><a href="/floor-cleaning">Granite Floor Care</a></li><li><a href="/floor-cleaning">Epoxy Floor Cleaning</a></li></ul></li>
-            <li class="dropdown-item has-submenu"><div class="submenu-link-wrapper"><a href="/glass-cleaning">Glass &amp; Facade Cleaning</a><button class="submenu-toggle" aria-expanded="false" aria-label="Toggle submenu">&#8250;</button></div><ul class="dropdown-submenu level-2"><li><a href="/glass-cleaning">Glass Cleaning</a></li><li><a href="/glass-cleaning">Facade Cleaning</a></li><li><a href="/glass-cleaning">Window Cleaning</a></li><li><a href="/glass-cleaning">High-Rise Glass Cleaning</a></li></ul></li>
-            <li class="dropdown-item"><a href="/hospital-cleaning">Hospital Cleaning</a></li>
-            <li class="dropdown-item"><a href="/housekeeping-services">Housekeeping Services</a></li>
-            <li class="dropdown-item"><a href="/janitorial-services">Janitorial Services</a></li>
-            <li class="dropdown-item"><a href="/disinfection-services">Sanitization &amp; Disinfection</a></li>
+            <li class="dropdown-item has-submenu"><div class="submenu-link-wrapper"><a href="/office-cleaning-services/">Office Cleaning Services</a><button class="submenu-toggle" aria-expanded="false" aria-label="Toggle submenu">&#8250;</button></div><ul class="dropdown-submenu level-2"><li><a href="/office-cleaning-services/">Corporate Office Cleaning</a></li><li><a href="/office-cleaning-services/">IT Park Cleaning</a></li><li><a href="/office-cleaning-services/">Daily Office Cleaning</a></li><li><a href="/office-cleaning-services/">Periodic Office Cleaning</a></li></ul></li>
+            <li class="dropdown-item has-submenu"><div class="submenu-link-wrapper"><a href="/office-cleaning-services/">Commercial Cleaning Services</a><button class="submenu-toggle" aria-expanded="false" aria-label="Toggle submenu">&#8250;</button></div><ul class="dropdown-submenu level-2"><li><a href="/office-cleaning-services/">Retail Cleaning</a></li><li><a href="/office-cleaning-services/">Showroom Cleaning</a></li><li><a href="/office-cleaning-services/">Mall Cleaning</a></li><li><a href="/office-cleaning-services/">Commercial Building Cleaning</a></li></ul></li>
+            <li class="dropdown-item has-submenu"><div class="submenu-link-wrapper"><a href="/industrial-cleaning-services/">Industrial Cleaning Services</a><button class="submenu-toggle" aria-expanded="false" aria-label="Toggle submenu">&#8250;</button></div><ul class="dropdown-submenu level-2"><li><a href="/factory-cleaning/">Factory Cleaning</a></li><li><a href="/industrial-cleaning-services/">Industrial Floor Cleaning</a></li><li><a href="/industrial-cleaning-services/">Production Area Cleaning</a></li><li><a href="/industrial-cleaning-services/">Heavy-Duty Industrial Cleaning</a></li></ul></li>
+            <li class="dropdown-item"><a href="/factory-cleaning/">Factory Cleaning</a></li>
+            <li class="dropdown-item has-submenu"><div class="submenu-link-wrapper"><a href="/warehouse-cleaning/">Warehouse Cleaning</a><button class="submenu-toggle" aria-expanded="false" aria-label="Toggle submenu">&#8250;</button></div><ul class="dropdown-submenu level-2"><li><a href="/warehouse-cleaning/">Warehouse Floor Cleaning</a></li><li><a href="/warehouse-cleaning/">Aisle Cleaning</a></li><li><a href="/warehouse-cleaning/">High-Level Dusting</a></li><li><a href="/warehouse-cleaning/">Industrial Warehouse Cleaning</a></li></ul></li>
+            <li class="dropdown-item"><a href="/commercial-deep-cleaning/">Deep Cleaning Services</a></li>
+            <li class="dropdown-item has-submenu"><div class="submenu-link-wrapper"><a href="/floor-scrubbing/">Floor Care &amp; Polishing</a><button class="submenu-toggle" aria-expanded="false" aria-label="Toggle submenu">&#8250;</button></div><ul class="dropdown-submenu level-2"><li><a href="/floor-scrubbing/">Floor Scrubbing</a></li><li><a href="/floor-scrubbing/">Floor Polishing</a></li><li><a href="/floor-scrubbing/">Marble Polishing</a></li><li><a href="/floor-scrubbing/">Granite Floor Care</a></li><li><a href="/floor-scrubbing/">Epoxy Floor Cleaning</a></li></ul></li>
+            <li class="dropdown-item has-submenu"><div class="submenu-link-wrapper"><a href="/facade-cleaning/">Glass &amp; Facade Cleaning</a><button class="submenu-toggle" aria-expanded="false" aria-label="Toggle submenu">&#8250;</button></div><ul class="dropdown-submenu level-2"><li><a href="/facade-cleaning/">Glass Cleaning</a></li><li><a href="/facade-cleaning/">Facade Cleaning</a></li><li><a href="/facade-cleaning/">Window Cleaning</a></li><li><a href="/facade-cleaning/">High-Rise Glass Cleaning</a></li></ul></li>
+            <li class="dropdown-item"><a href="/hospital-cleaning/">Hospital Cleaning</a></li>
+            <li class="dropdown-item"><a href="/hotel-cleaning/">Housekeeping Services</a></li>
+            <li class="dropdown-item"><a href="/office-cleaning-services/">Janitorial Services</a></li>
+            <li class="dropdown-item"><a href="/disinfection-sanitization/">Sanitization &amp; Disinfection</a></li>
           </ul>
         </li>
-        <li><a href="/gallery" class="active">Gallery</a></li>
+        <li><a href="/gallery/" class="active">Gallery</a></li>
         <li><a href="/#faq">FAQs</a></li>
         <li class="nav-item has-dropdown">
-          <a href="/locations" class="nav-link dropdown-toggle" aria-haspopup="true" aria-expanded="false">Locations <span class="dropdown-icon">&#9660;</span></a>
+          <a href="/locations/" class="nav-link dropdown-toggle" aria-haspopup="true" aria-expanded="false">Locations <span class="dropdown-icon">&#9660;</span></a>
           <div class="dropdown-menu location-dropdown">
             <div class="dropdown-header">Chennai</div>
             <div class="location-grid">
-              <a href="/chennai/guindy-commercial-cleaning" class="location-item">Guindy</a>
-              <a href="/chennai/ambattur-commercial-cleaning" class="location-item">Ambattur</a>
-              <a href="/chennai/thiruvanmiyur-commercial-cleaning" class="location-item">Thiruvanmiyur</a>
-              <a href="/chennai/perungudi-commercial-cleaning" class="location-item">Perungudi</a>
-              <a href="/chennai/sriperumbudur-commercial-cleaning" class="location-item">Sriperumbudur</a>
-              <a href="/chennai/oragadam-commercial-cleaning" class="location-item">Oragadam</a>
-              <a href="/chennai/irungattukottai-commercial-cleaning" class="location-item">Irungattukottai</a>
-              <a href="/chennai/siruseri-commercial-cleaning" class="location-item">Siruseri</a>
-              <a href="/chennai/maraimalai-nagar-commercial-cleaning" class="location-item">Maraimalai Nagar</a>
-              <a href="/chennai/kodungaiyur-commercial-cleaning" class="location-item">Kodungaiyur</a>
-              <a href="/chennai/villivakkam-commercial-cleaning" class="location-item">Villivakkam</a>
-              <a href="/chennai/arumbakkam-commercial-cleaning" class="location-item">Arumbakkam</a>
+              <a href="/chennai/guindy-cleaning-services/" class="location-item">Guindy</a>
+              <a href="/chennai/ambattur-cleaning-services/" class="location-item">Ambattur</a>
+              <a href="/chennai/thiruvanmiyur-cleaning-services/" class="location-item">Thiruvanmiyur</a>
+              <a href="/chennai/perungudi-cleaning-services/" class="location-item">Perungudi</a>
+              <a href="/chennai/sriperumbudur-cleaning-services/" class="location-item">Sriperumbudur</a>
+              <a href="/chennai/oragadam-cleaning-services/" class="location-item">Oragadam</a>
+              <a href="/chennai/irungattukottai-cleaning-services/" class="location-item">Irungattukottai</a>
+              <a href="/chennai/siruseri-cleaning-services/" class="location-item">Siruseri</a>
+              <a href="/chennai/maraimalai-nagar-cleaning-services/" class="location-item">Maraimalai Nagar</a>
+              <a href="/chennai/kodungaiyur-cleaning-services/" class="location-item">Kodungaiyur</a>
+              <a href="/chennai/villivakkam-cleaning-services/" class="location-item">Villivakkam</a>
+              <a href="/chennai/arumbakkam-cleaning-services/" class="location-item">Arumbakkam</a>
             </div>
           </div>
         </li>
-        <li><a href="/contact">Contact</a></li>
+        <li><a href="/contact/">Contact</a></li>
       </ul>
     </nav>
     <div class="header-actions">
@@ -210,35 +210,35 @@ const html = `<!DOCTYPE html>
   <nav class="mobile-nav" id="mobile-nav" aria-hidden="true">
     <ul>
       <li><a href="/">Home</a></li>
-      <li><a href="/about">About Us</a></li>
+      <li><a href="/about/">About Us</a></li>
       <li class="nav-item has-dropdown">
-        <a href="/services" class="nav-link dropdown-toggle" aria-haspopup="true" aria-expanded="false">Services <span class="dropdown-icon">&#9660;</span></a>
+        <a href="/services/" class="nav-link dropdown-toggle" aria-haspopup="true" aria-expanded="false">Services <span class="dropdown-icon">&#9660;</span></a>
         <ul class="dropdown-menu level-1">
-          <li class="dropdown-item"><a href="/office-cleaning-services">Office Cleaning</a></li>
-          <li class="dropdown-item"><a href="/commercial-cleaning-services">Commercial Cleaning</a></li>
-          <li class="dropdown-item"><a href="/industrial-cleaning-services">Industrial Cleaning</a></li>
-          <li class="dropdown-item"><a href="/factory-cleaning">Factory Cleaning</a></li>
-          <li class="dropdown-item"><a href="/warehouse-cleaning">Warehouse Cleaning</a></li>
-          <li class="dropdown-item"><a href="/deep-cleaning-services">Deep Cleaning</a></li>
-          <li class="dropdown-item"><a href="/floor-cleaning">Floor Care</a></li>
-          <li class="dropdown-item"><a href="/glass-cleaning">Glass &amp; Facade</a></li>
-          <li class="dropdown-item"><a href="/hospital-cleaning">Hospital Cleaning</a></li>
-          <li class="dropdown-item"><a href="/disinfection-services">Disinfection</a></li>
+          <li class="dropdown-item"><a href="/office-cleaning-services/">Office Cleaning</a></li>
+          <li class="dropdown-item"><a href="/office-cleaning-services/">Commercial Cleaning</a></li>
+          <li class="dropdown-item"><a href="/industrial-cleaning-services/">Industrial Cleaning</a></li>
+          <li class="dropdown-item"><a href="/factory-cleaning/">Factory Cleaning</a></li>
+          <li class="dropdown-item"><a href="/warehouse-cleaning/">Warehouse Cleaning</a></li>
+          <li class="dropdown-item"><a href="/commercial-deep-cleaning/">Deep Cleaning</a></li>
+          <li class="dropdown-item"><a href="/floor-scrubbing/">Floor Care</a></li>
+          <li class="dropdown-item"><a href="/facade-cleaning/">Glass &amp; Facade</a></li>
+          <li class="dropdown-item"><a href="/hospital-cleaning/">Hospital Cleaning</a></li>
+          <li class="dropdown-item"><a href="/disinfection-sanitization/">Disinfection</a></li>
         </ul>
       </li>
-      <li><a href="/gallery" class="active">Gallery</a></li>
+      <li><a href="/gallery/" class="active">Gallery</a></li>
       <li><a href="/#faq">FAQs</a></li>
       <li class="nav-item has-dropdown">
-        <a href="/locations" class="nav-link dropdown-toggle" aria-haspopup="true" aria-expanded="false">Locations <span class="dropdown-icon">&#9660;</span></a>
+        <a href="/locations/" class="nav-link dropdown-toggle" aria-haspopup="true" aria-expanded="false">Locations <span class="dropdown-icon">&#9660;</span></a>
         <ul class="dropdown-menu level-1">
-          <li class="dropdown-item"><a href="/chennai/guindy-commercial-cleaning">Guindy</a></li>
-          <li class="dropdown-item"><a href="/chennai/ambattur-commercial-cleaning">Ambattur</a></li>
-          <li class="dropdown-item"><a href="/chennai/sriperumbudur-commercial-cleaning">Sriperumbudur</a></li>
-          <li class="dropdown-item"><a href="/chennai/oragadam-commercial-cleaning">Oragadam</a></li>
-          <li class="dropdown-item"><a href="/chennai/siruseri-commercial-cleaning">Siruseri</a></li>
+          <li class="dropdown-item"><a href="/chennai/guindy-cleaning-services/">Guindy</a></li>
+          <li class="dropdown-item"><a href="/chennai/ambattur-cleaning-services/">Ambattur</a></li>
+          <li class="dropdown-item"><a href="/chennai/sriperumbudur-cleaning-services/">Sriperumbudur</a></li>
+          <li class="dropdown-item"><a href="/chennai/oragadam-cleaning-services/">Oragadam</a></li>
+          <li class="dropdown-item"><a href="/chennai/siruseri-cleaning-services/">Siruseri</a></li>
         </ul>
       </li>
-      <li><a href="/contact">Contact</a></li>
+      <li><a href="/contact/">Contact</a></li>
       <li><a href="#quote-form" class="btn btn-primary btn-full">Get Free Quote</a></li>
     </ul>
   </nav>
@@ -516,12 +516,12 @@ const html = `<!DOCTYPE html>
   <div class="container">
     <div class="section-header text-center fade-up"><h2 class="section-title">Our Cleaning Service Categories</h2><p class="section-subtitle">Kleanmax covers the full spectrum of commercial and industrial cleaning requirements across Chennai.</p></div>
     <div class="category-cards">
-      <a href="/office-cleaning-services" class="category-card fade-up"><div class="cat-icon">&#127970;</div><div class="cat-body"><h3>Office Cleaning</h3><p>Daily and periodic cleaning for corporate offices, IT parks and business centres.</p><div class="cat-tags"><span class="cat-tag">Corporate Offices</span><span class="cat-tag">IT Parks</span><span class="cat-tag">Business Centres</span></div></div></a>
-      <a href="/industrial-cleaning-services" class="category-card fade-up"><div class="cat-icon">&#127981;</div><div class="cat-body"><h3>Industrial Cleaning</h3><p>Heavy-duty sanitation for manufacturing plants and industrial facilities.</p><div class="cat-tags"><span class="cat-tag">Factories</span><span class="cat-tag">Manufacturing</span><span class="cat-tag">Production Areas</span></div></div></a>
-      <a href="/warehouse-cleaning" class="category-card fade-up"><div class="cat-icon">&#128230;</div><div class="cat-body"><h3>Warehouse Cleaning</h3><p>Floor and aisle cleaning for warehouses, distribution and logistics facilities.</p><div class="cat-tags"><span class="cat-tag">Warehouses</span><span class="cat-tag">Distribution</span><span class="cat-tag">Logistics</span></div></div></a>
-      <a href="/hospital-cleaning" class="category-card fade-up"><div class="cat-icon">&#127973;</div><div class="cat-body"><h3>Healthcare Cleaning</h3><p>Infection-controlled cleaning for hospitals, clinics and healthcare facilities.</p><div class="cat-tags"><span class="cat-tag">Hospitals</span><span class="cat-tag">Clinics</span><span class="cat-tag">Healthcare</span></div></div></a>
-      <a href="/commercial-cleaning-services" class="category-card fade-up"><div class="cat-icon">&#127980;</div><div class="cat-body"><h3>Commercial Cleaning</h3><p>Cleaning for retail spaces, showrooms, commercial buildings and malls.</p><div class="cat-tags"><span class="cat-tag">Retail</span><span class="cat-tag">Showrooms</span><span class="cat-tag">Malls</span></div></div></a>
-      <a href="/floor-cleaning" class="category-card fade-up"><div class="cat-icon">&#10024;</div><div class="cat-body"><h3>Floor Care</h3><p>Machine scrubbing, polishing and hard-floor maintenance for commercial spaces.</p><div class="cat-tags"><span class="cat-tag">Scrubbing</span><span class="cat-tag">Polishing</span><span class="cat-tag">Marble &amp; Granite</span></div></div></a>
+      <a href="/office-cleaning-services/" class="category-card fade-up"><div class="cat-icon">&#127970;</div><div class="cat-body"><h3>Office Cleaning</h3><p>Daily and periodic cleaning for corporate offices, IT parks and business centres.</p><div class="cat-tags"><span class="cat-tag">Corporate Offices</span><span class="cat-tag">IT Parks</span><span class="cat-tag">Business Centres</span></div></div></a>
+      <a href="/industrial-cleaning-services/" class="category-card fade-up"><div class="cat-icon">&#127981;</div><div class="cat-body"><h3>Industrial Cleaning</h3><p>Heavy-duty sanitation for manufacturing plants and industrial facilities.</p><div class="cat-tags"><span class="cat-tag">Factories</span><span class="cat-tag">Manufacturing</span><span class="cat-tag">Production Areas</span></div></div></a>
+      <a href="/warehouse-cleaning/" class="category-card fade-up"><div class="cat-icon">&#128230;</div><div class="cat-body"><h3>Warehouse Cleaning</h3><p>Floor and aisle cleaning for warehouses, distribution and logistics facilities.</p><div class="cat-tags"><span class="cat-tag">Warehouses</span><span class="cat-tag">Distribution</span><span class="cat-tag">Logistics</span></div></div></a>
+      <a href="/hospital-cleaning/" class="category-card fade-up"><div class="cat-icon">&#127973;</div><div class="cat-body"><h3>Healthcare Cleaning</h3><p>Infection-controlled cleaning for hospitals, clinics and healthcare facilities.</p><div class="cat-tags"><span class="cat-tag">Hospitals</span><span class="cat-tag">Clinics</span><span class="cat-tag">Healthcare</span></div></div></a>
+      <a href="/office-cleaning-services/" class="category-card fade-up"><div class="cat-icon">&#127980;</div><div class="cat-body"><h3>Commercial Cleaning</h3><p>Cleaning for retail spaces, showrooms, commercial buildings and malls.</p><div class="cat-tags"><span class="cat-tag">Retail</span><span class="cat-tag">Showrooms</span><span class="cat-tag">Malls</span></div></div></a>
+      <a href="/floor-scrubbing/" class="category-card fade-up"><div class="cat-icon">&#10024;</div><div class="cat-body"><h3>Floor Care</h3><p>Machine scrubbing, polishing and hard-floor maintenance for commercial spaces.</p><div class="cat-tags"><span class="cat-tag">Scrubbing</span><span class="cat-tag">Polishing</span><span class="cat-tag">Marble &amp; Granite</span></div></div></a>
     </div>
   </div>
 </section>
@@ -582,12 +582,12 @@ const html = `<!DOCTYPE html>
   <div class="container">
     <div class="footer-grid">
       <div class="footer-col brand-col"><a href="/" class="logo logo-light mb-3 d-inline-block"><img src="/assets/images/logo.png" alt="Kleanmax Logo" class="header-logo"></a><p class="text-muted">Happy Mind Service</p><p class="text-muted mt-3 text-sm">Professional commercial and industrial cleaning services in Chennai.</p></div>
-      <div class="footer-col"><h4>Services</h4><ul><li><a href="/office-cleaning-services">Office Cleaning</a></li><li><a href="/industrial-cleaning-services">Industrial Cleaning</a></li><li><a href="/factory-cleaning">Factory Cleaning</a></li><li><a href="/warehouse-cleaning">Warehouse Cleaning</a></li><li><a href="/deep-cleaning-services">Deep Cleaning</a></li><li><a href="/floor-cleaning">Floor Care</a></li><li><a href="/glass-cleaning">Glass &amp; Facade</a></li><li><a href="/hospital-cleaning">Hospital Cleaning</a></li></ul></div>
-      <div class="footer-col"><h4>Locations</h4><ul><li><a href="/chennai/guindy-commercial-cleaning">Guindy</a></li><li><a href="/chennai/ambattur-commercial-cleaning">Ambattur</a></li><li><a href="/chennai/sriperumbudur-commercial-cleaning">Sriperumbudur</a></li><li><a href="/chennai/oragadam-commercial-cleaning">Oragadam</a></li><li><a href="/chennai/siruseri-commercial-cleaning">Siruseri</a></li><li><a href="/chennai/perungudi-commercial-cleaning">Perungudi</a></li><li><a href="/chennai/irungattukottai-commercial-cleaning">Irungattukottai</a></li><li><a href="/locations">All Locations</a></li></ul></div>
-      <div class="footer-col"><h4>Company</h4><ul><li><a href="/about">About Us</a></li><li><a href="/gallery">Gallery</a></li><li><a href="/#faq">FAQs</a></li><li><a href="/contact">Contact</a></li></ul></div>
+      <div class="footer-col"><h4>Services</h4><ul><li><a href="/office-cleaning-services/">Office Cleaning</a></li><li><a href="/industrial-cleaning-services/">Industrial Cleaning</a></li><li><a href="/factory-cleaning/">Factory Cleaning</a></li><li><a href="/warehouse-cleaning/">Warehouse Cleaning</a></li><li><a href="/commercial-deep-cleaning/">Deep Cleaning</a></li><li><a href="/floor-scrubbing/">Floor Care</a></li><li><a href="/facade-cleaning/">Glass &amp; Facade</a></li><li><a href="/hospital-cleaning/">Hospital Cleaning</a></li></ul></div>
+      <div class="footer-col"><h4>Locations</h4><ul><li><a href="/chennai/guindy-cleaning-services/">Guindy</a></li><li><a href="/chennai/ambattur-cleaning-services/">Ambattur</a></li><li><a href="/chennai/sriperumbudur-cleaning-services/">Sriperumbudur</a></li><li><a href="/chennai/oragadam-cleaning-services/">Oragadam</a></li><li><a href="/chennai/siruseri-cleaning-services/">Siruseri</a></li><li><a href="/chennai/perungudi-cleaning-services/">Perungudi</a></li><li><a href="/chennai/irungattukottai-cleaning-services/">Irungattukottai</a></li><li><a href="/locations/">All Locations</a></li></ul></div>
+      <div class="footer-col"><h4>Company</h4><ul><li><a href="/about/">About Us</a></li><li><a href="/gallery/">Gallery</a></li><li><a href="/#faq">FAQs</a></li><li><a href="/contact/">Contact</a></li></ul></div>
       <div class="footer-col"><h4>Contact Us</h4><ul class="contact-list"><li><a href="tel:+917338882034">+91 73388 82034</a></li><li><a href="tel:+918122282034">+91 81222 82034</a></li><li><a href="mailto:info@kleanmax.com">info@kleanmax.com</a></li><li><a href="https://wa.me/917338882034" target="_blank" rel="noopener">WhatsApp Chat</a></li></ul></div>
     </div>
-    <div class="footer-bottom"><div class="copyright">&copy; <span id="year">2026</span> Kleanmax. All rights reserved.</div><div class="footer-links"><a href="/privacy">Privacy Policy</a><a href="/terms">Terms of Service</a></div></div>
+    <div class="footer-bottom"><div class="copyright">&copy; <span id="year">2026</span> Kleanmax. All rights reserved.</div><div class="footer-links"><a href="/privacy/">Privacy Policy</a><a href="/terms/">Terms of Service</a></div></div>
   </div>
 </footer>
 
