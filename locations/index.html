@@ -3,19 +3,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Commercial &amp; Industrial Cleaning Locations in Chennai | Kleanmax</title>
+    <title>North Chennai &amp; Industrial Cleaning Areas | Klean Max</title>
     <!-- Transparent Butterfly Favicon -->
     <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg">
     <link rel="icon" type="image/png" href="/assets/images/favicon.png">
     <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
     <link rel="apple-touch-icon" href="/assets/images/favicon.png">
     
-    <meta name="description" content="Explore Kleanmax commercial cleaning service locations across Chennai. Serving Guindy, OMR, Ambattur, Sriperumbudur, Oragadam, Perungudi, Siruseri and all industrial corridors.">
+    <meta name="description" content="Klean Max serves North Chennai (Manali, Madhavaram, Red Hills, Gummidipoondi, Vichoor, Ennore, Ambattur) and Sriperumbudur, Oragadam &amp; OMR.">
     <link rel="canonical" href="https://www.kleanmax.com/locations/">
 
     <!-- Open Graph Data -->
-    <meta property="og:title" content="Commercial &amp; Industrial Cleaning Locations in Chennai | Kleanmax">
-    <meta property="og:description" content="Explore Kleanmax commercial cleaning service locations across Chennai. Serving Guindy, OMR, Ambattur, Sriperumbudur, Oragadam, Perungudi, and more.">
+    <meta property="og:title" content="North Chennai &amp; Industrial Cleaning Areas | Klean Max">
+    <meta property="og:description" content="Klean Max serves North Chennai (Manali, Madhavaram, Red Hills, Gummidipoondi, Vichoor, Ennore, Ambattur) and Sriperumbudur, Oragadam &amp; OMR.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://www.kleanmax.com/locations/">
     <meta property="og:image" content="https://www.kleanmax.com/assets/images/hero-home.webp">
@@ -41,7 +41,7 @@
     }
     </script>
 </head>
-<body>
+<body class="has-sticky-cta">
 
     <!-- Header -->
     <header class="header sticky-header" id="header">
@@ -189,6 +189,16 @@
             </div>
         </section>
 
+        <!-- B2B Quick-Facts Strip -->
+        <section class="b2b-quick-strip" aria-label="B2B Service Highlights">
+            <div class="container b2b-quick-grid">
+                <div class="b2b-quick-item"><span>&#10003;</span> 24-Hr Site Survey</div>
+                <div class="b2b-quick-item"><span>&#10003;</span> GST &amp; ESI/PF Compliant</div>
+                <div class="b2b-quick-item"><span>&#10003;</span> Night &amp; Shutdown Shifts</div>
+                <div class="b2b-quick-item"><span>&#10003;</span> Ride-On Scrubber Fleet</div>
+            </div>
+        </section>
+
         <!-- Locations Grid Section -->
         <section class="section-padding">
             <div class="container">
@@ -197,7 +207,20 @@
                     <p class="section-subtitle">Select your area below to view specialized commercial and industrial cleaning services available in your corridor.</p>
                 </div>
 
-                <div class="services-grid" style="margin-top:2.5rem;">
+                <!-- Zone Filter & Search -->
+                <div class="loc-filter-wrap" style="margin-top:1.75rem;">
+                    <div class="loc-filter-tabs" role="tablist" aria-label="Filter locations by zone">
+                        <button type="button" class="loc-tab active" data-zone="all">All Areas</button>
+                        <button type="button" class="loc-tab" data-zone="north">North Chennai Industrial</button>
+                        <button type="button" class="loc-tab" data-zone="west">West &amp; Auto Corridor</button>
+                        <button type="button" class="loc-tab" data-zone="it">IT &amp; Commercial Hubs</button>
+                    </div>
+                    <div class="loc-search-box">
+                        <input type="search" id="locSearchInput" placeholder="Search industrial estate or area (e.g., Ambattur, Gummidipoondi, OMR)..." aria-label="Search Chennai locations">
+                    </div>
+                </div>
+
+                <div class="services-grid" id="locationsCardGrid" style="margin-top:1.75rem;">
                     <!-- Location Card 1 -->
                     <div class="service-card fade-up">
                         <div class="service-card-content">
@@ -463,5 +486,42 @@
 
     <!-- JS -->
     <script src="/assets/js/main.js"></script>
+    <script>
+    (function() {
+        var grid = document.getElementById('locationsCardGrid');
+        var tabs = document.querySelectorAll('.loc-tab');
+        var search = document.getElementById('locSearchInput');
+        if (!grid) return;
+        var northRe = /ambattur|gummidipoondi|vichoor|kodungaiyur|manallur|thervoy|thirumullaivoil|manali|madhavaram|red hills|ennore/i;
+        var westRe = /sriperumbudur|oragadam|irungattukottai|maraimalai|mappedu|pillaipakkam|vallam|nemili|poonamallee|thirumazhisai|thirumudivakkam|kakkalur/i;
+        var cards = Array.from(grid.querySelectorAll('.service-card'));
+        cards.forEach(function(card) {
+            var txt = card.textContent || '';
+            card.dataset.zone = northRe.test(txt) ? 'north' : (westRe.test(txt) ? 'west' : 'it');
+        });
+        var activeZone = 'all';
+        function filterCards() {
+            var q = (search && search.value ? search.value.trim().toLowerCase() : '');
+            cards.forEach(function(card) {
+                var zOk = (activeZone === 'all' || card.dataset.zone === activeZone);
+                var qOk = (!q || (card.textContent || '').toLowerCase().indexOf(q) !== -1);
+                card.style.display = (zOk && qOk) ? '' : 'none';
+            });
+        }
+        tabs.forEach(function(btn) {
+            btn.addEventListener('click', function() {
+                tabs.forEach(function(b) { b.classList.remove('active'); });
+                btn.classList.add('active');
+                activeZone = btn.dataset.zone || 'all';
+                filterCards();
+            });
+        });
+        if (search) search.addEventListener('input', filterCards);
+    })();
+    </script>
+    <div class="mobile-sticky-cta" aria-label="Quick Contact Actions">
+        <a href="tel:+917338882034" class="m-cta-call">Call +91 73388 82034</a>
+        <a href="https://wa.me/917338882034?text=Hello%20Klean%20Max%2C%20I%20would%20like%20a%20B2B%20cleaning%20quote." target="_blank" rel="noopener" class="m-cta-wa">WhatsApp Quote</a>
+    </div>
 </body>
 </html>

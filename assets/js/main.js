@@ -180,26 +180,20 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
-    // --- 6. Form Validation & Google Apps Script Backend Submission ---
-    // Paste your deployed Google Apps Script Web App URL here!
-    const GOOGLE_APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycby7zgBWQ9mTSsgqdOu5Shg05eX9VPnfM0VaRSxoCelPw7pGj9NAFwhG79-vMJ8OdLtSmw/exec';
+    // --- 6. Form Validation & Direct WhatsApp Submission ---
+    const WHATSAPP_NUMBER = '917338882034';
     const forms = document.querySelectorAll('form');
 
     forms.forEach(form => {
-
         const statusDiv = form.querySelector('.form-status');
-        const submitBtn = form.querySelector('button[type="submit"]');
-
-        form.addEventListener('submit', async (e) => {
+        form.addEventListener('submit', (e) => {
             e.preventDefault();
 
             let isValid = true;
             const inputs = form.querySelectorAll('input[required], select[required]');
-
             inputs.forEach(input => {
                 const group = input.closest('.form-group') || input.parentElement;
                 const errorMsg = group ? group.querySelector('.error-msg') : null;
-
                 if (!input.value.trim()) {
                     isValid = false;
                     if (group) group.classList.add('error');
@@ -207,13 +201,12 @@ document.addEventListener('DOMContentLoaded', () => {
                 } else {
                     if (group) group.classList.remove('error');
                 }
-
                 if ((input.type === 'tel' || input.name === 'phone') && input.value.trim()) {
                     const cleanPhone = input.value.replace(/\D/g, '');
                     if (cleanPhone.length !== 10) {
                         isValid = false;
                         if (group) group.classList.add('error');
-                        if (errorMsg) errorMsg.textContent = 'Please enter a valid mandatory 10-digit mobile number.';
+                        if (errorMsg) errorMsg.textContent = 'Please enter a valid 10-digit mobile number.';
                     } else {
                         input.value = cleanPhone;
                     }
@@ -222,53 +215,36 @@ document.addEventListener('DOMContentLoaded', () => {
 
             if (!isValid) return;
 
-            const btnText = submitBtn ? submitBtn.querySelector('.btn-text') : null;
-            const loader = submitBtn ? submitBtn.querySelector('.loader') : null;
+            const name = (form.querySelector('[name="fullName"]')?.value || '').trim();
+            const phone = (form.querySelector('[name="phone"]')?.value || '').trim();
+            const email = (form.querySelector('[name="email"]')?.value || '').trim();
+            const serviceEl = form.querySelector('[name="service"]');
+            const service = serviceEl ? (serviceEl.options[serviceEl.selectedIndex]?.text || serviceEl.value) : '';
+            const location = (form.querySelector('[name="location"]')?.value || '').trim();
+            const message = (form.querySelector('[name="message"]')?.value || '').trim();
 
-            if (btnText) btnText.classList.add('hidden');
-            if (loader) loader.classList.remove('hidden');
-            if (submitBtn) submitBtn.disabled = true;
-            if (statusDiv) {
-                statusDiv.textContent = '';
-                statusDiv.className = 'form-status';
+            const lines = [
+                'Hello Klean Max, I would like to request a quote:',
+                '',
+                '*Name:* ' + name,
+                '*Phone:* ' + phone
+            ];
+            if (email) lines.push('*Email:* ' + email);
+            if (service) lines.push('*Service Required:* ' + service);
+            if (location) lines.push('*Location:* ' + location);
+            if (message) lines.push('*Details:* ' + message);
+            lines.push('*Page:* ' + window.location.href);
+
+            const waUrl = 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(lines.join('\n'));
+            const opened = window.open(waUrl, '_blank', 'noopener');
+            if (!opened) {
+                window.location.href = waUrl;
             }
 
-            try {
-                const formData = new FormData(form);
-                formData.append('pageUrl', window.location.href);
-
-                const searchParams = new URLSearchParams();
-                for (const [key, value] of formData.entries()) {
-                    searchParams.append(key, value);
-                }
-
-                // Submit to Google Apps Script if URL configured
-                if (GOOGLE_APPS_SCRIPT_URL && !GOOGLE_APPS_SCRIPT_URL.includes('YOUR_GOOGLE_APPS_SCRIPT')) {
-                    await fetch(GOOGLE_APPS_SCRIPT_URL, {
-                        method: 'POST',
-                        mode: 'no-cors',
-                        body: searchParams
-                    });
-                } else {
-                    // Friendly fallback delay if URL not pasted yet
-                    await new Promise(resolve => setTimeout(resolve, 1200));
-                }
-
-                if (statusDiv) {
-                    statusDiv.textContent = 'Thank you! Your inspection request has been submitted. Our team will contact you within 30 minutes.';
-                    statusDiv.classList.add('status-success');
-                }
-                form.reset();
-
-            } catch (error) {
-                if (statusDiv) {
-                    statusDiv.textContent = 'Submission error. Please call us directly at +91 73388 82034.';
-                    statusDiv.classList.add('status-error');
-                }
-            } finally {
-                if (btnText) btnText.classList.remove('hidden');
-                if (loader) loader.classList.add('hidden');
-                if (submitBtn) submitBtn.disabled = false;
+            if (statusDiv) {
+                statusDiv.style.display = 'block';
+                statusDiv.textContent = 'Opening WhatsApp with your enquiry details...';
+                statusDiv.className = 'form-status status-success';
             }
         });
 

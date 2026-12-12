@@ -800,7 +800,7 @@ module.exports = [
     },
     {
         "id": "thervoy-kandigai",
-        "name": "Thermoy Kandigai",
+        "name": "Thervoy Kandigai",
         "slug": "chennai/thervoy-kandigai-cleaning-services",
         "type": "heavy_industrial",
         "focus": "industrial",
